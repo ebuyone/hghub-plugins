@@ -1,6 +1,6 @@
 export const meta = {
   id: 'huangguo',
-  name: '黄果短剧',
+  name: '黄果短剧1',
   version: '1.0.0',
   protocol: 1,
   description: '黄果短剧站点源：首页、分类、搜索、详情、HLS 播放与图文。封面走站点公开的 AES-CBC 图片协议。',
