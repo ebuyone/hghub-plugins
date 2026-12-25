@@ -1,13 +1,13 @@
 export const meta = {
   id: 'huangguo',
-  name: '黄果短剧1',
+  name: '黄果短剧',
   version: '1.0.0',
   protocol: 1,
   description: '黄果短剧站点源：首页、分类、搜索、详情、HLS 播放与图文。封面走站点公开的 AES-CBC 图片协议。',
   author: 'community',
   kind: 'source',
   mature: true,
-  linkDomains: ['d2f1636icqru0f.cloudfront.net'],
+  linkDomains: ['d2f1636icqru0f.cloudfront.net', 'huangguoai.com', 'www.huangguoai.com', 'huangguoai.ai'],
   defaultHeaders: {
     Referer: 'https://d2f1636icqru0f.cloudfront.net/',
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
