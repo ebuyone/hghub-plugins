@@ -7,9 +7,9 @@ export const meta = {
   author: 'community',
   kind: 'source',
   mature: true,
-  linkDomains: ['huangguoai.com', 'www.huangguoai.com', 'huangguoai.ai'],
+  linkDomains: ['d2f1636icqru0f.cloudfront.net'],
   defaultHeaders: {
-    Referer: 'https://huangguoai.com/',
+    Referer: 'https://d2f1636icqru0f.cloudfront.net/',
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
   },
   timeouts: { read: 20, playback: 30 },
@@ -18,7 +18,7 @@ export const meta = {
   ],
 };
 
-const FALLBACK_ORIGIN = 'https://huangguoai.com';
+const FALLBACK_ORIGIN = 'https://d2f1636icqru0f.cloudfront.net';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 const COVER_KEY_B64 = 'ZjVkOTY1ZGY3NTMzNjI3MA==';
 const COVER_IV_B64 = 'OTdiNjAzOTRhYmMyZmJlMQ==';
